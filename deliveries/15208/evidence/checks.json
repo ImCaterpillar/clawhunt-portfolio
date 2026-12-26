@@ -500,9 +500,9 @@
       "status": "passed",
       "final": {
         "mode": "won",
-        "frame": 256,
+        "frame": 228,
         "health": [
-          36,
+          48,
           0
         ],
         "states": [
@@ -511,7 +511,7 @@
         ],
         "ages": [
           0,
-          4
+          0
         ],
         "stun": [
           0,
@@ -523,14 +523,14 @@
         ],
         "positions": [
           -4.48,
-          -2.5
+          -2
         ],
         "winner": "lead",
-        "inputs": 14,
+        "inputs": 13,
         "lastKey": "heavy",
         "restarts": 1
       },
-      "observations": 127,
+      "observations": 114,
       "first": [
         {
           "mode": "live",
@@ -598,7 +598,7 @@
         },
         {
           "mode": "live",
-          "frame": 45,
+          "frame": 44,
           "health": [
             54,
             60
@@ -608,7 +608,7 @@
             "block"
           ],
           "ages": [
-            4,
+            3,
             0
           ],
           "stun": [
@@ -694,7 +694,7 @@
         },
         {
           "mode": "live",
-          "frame": 50,
+          "frame": 49,
           "health": [
             54,
             60
@@ -704,7 +704,7 @@
             "block"
           ],
           "ages": [
-            9,
+            8,
             0
           ],
           "stun": [
@@ -728,9 +728,9 @@
       "last": [
         {
           "mode": "live",
-          "frame": 248,
+          "frame": 220,
           "health": [
-            36,
+            48,
             5
           ],
           "states": [
@@ -739,30 +739,30 @@
           ],
           "ages": [
             5,
-            4
+            0
           ],
           "stun": [
             0,
-            14
+            15
           ],
           "guard": [
             12,
-            4
+            0
           ],
           "positions": [
             -4.48,
-            -2.81
+            -2.31
           ],
           "winner": null,
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         },
         {
           "mode": "live",
-          "frame": 250,
+          "frame": 222,
           "health": [
-            36,
+            48,
             5
           ],
           "states": [
@@ -771,30 +771,30 @@
           ],
           "ages": [
             7,
-            4
+            0
           ],
           "stun": [
             0,
-            12
+            13
           ],
           "guard": [
             12,
-            4
+            0
           ],
           "positions": [
             -4.48,
-            -2.81
+            -2.31
           ],
           "winner": null,
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         },
         {
           "mode": "live",
-          "frame": 251,
+          "frame": 224,
           "health": [
-            36,
+            48,
             5
           ],
           "states": [
@@ -802,8 +802,8 @@
             "stun"
           ],
           "ages": [
-            8,
-            4
+            9,
+            0
           ],
           "stun": [
             0,
@@ -811,22 +811,22 @@
           ],
           "guard": [
             12,
-            4
+            0
           ],
           "positions": [
             -4.48,
-            -2.81
+            -2.31
           ],
           "winner": null,
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         },
         {
           "mode": "live",
-          "frame": 253,
+          "frame": 225,
           "health": [
-            36,
+            48,
             5
           ],
           "states": [
@@ -835,30 +835,30 @@
           ],
           "ages": [
             10,
-            4
+            0
           ],
           "stun": [
             0,
-            9
+            10
           ],
           "guard": [
             12,
-            4
+            0
           ],
           "positions": [
             -4.48,
-            -2.81
+            -2.31
           ],
           "winner": null,
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         },
         {
           "mode": "live",
-          "frame": 255,
+          "frame": 227,
           "health": [
-            36,
+            48,
             5
           ],
           "states": [
@@ -867,30 +867,30 @@
           ],
           "ages": [
             12,
-            4
+            0
           ],
           "stun": [
             0,
-            7
+            8
           ],
           "guard": [
             12,
-            4
+            0
           ],
           "positions": [
             -4.48,
-            -2.81
+            -2.31
           ],
           "winner": null,
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         },
         {
           "mode": "won",
-          "frame": 256,
+          "frame": 228,
           "health": [
-            36,
+            48,
             0
           ],
           "states": [
@@ -899,7 +899,7 @@
           ],
           "ages": [
             0,
-            4
+            0
           ],
           "stun": [
             0,
@@ -911,10 +911,10 @@
           ],
           "positions": [
             -4.48,
-            -2.5
+            -2
           ],
           "winner": "lead",
-          "inputs": 14,
+          "inputs": 13,
           "lastKey": "heavy",
           "restarts": 1
         }
@@ -1064,14 +1064,14 @@
       },
       "final": {
         "mode": "live",
-        "frame": 191,
+        "frame": 190,
         "health": [
           18,
           60
         ],
         "states": [
           "attack",
-          "block"
+          "idle"
         ],
         "ages": [
           6,
@@ -1133,10 +1133,10 @@
       },
       "final": {
         "mode": "live",
-        "frame": 192,
+        "frame": 190,
         "health": [
-          18,
-          60
+          42,
+          43
         ],
         "states": [
           "attack",
@@ -1144,7 +1144,7 @@
         ],
         "ages": [
           6,
-          0
+          4
         ],
         "stun": [
           0,
@@ -1152,11 +1152,11 @@
         ],
         "guard": [
           12,
-          7
+          4
         ],
         "positions": [
-          -4.48,
-          -3.6
+          -4.3500000000000005,
+          -3.47
         ],
         "winner": null,
         "inputs": 22,
@@ -1236,7 +1236,7 @@
       },
       {
         "mode": "live",
-        "frame": 45,
+        "frame": 44,
         "health": [
           54,
           60
@@ -1246,7 +1246,7 @@
           "block"
         ],
         "ages": [
-          4,
+          3,
           0
         ],
         "stun": [
@@ -1332,7 +1332,7 @@
       },
       {
         "mode": "live",
-        "frame": 50,
+        "frame": 49,
         "health": [
           54,
           60
@@ -1342,7 +1342,7 @@
           "block"
         ],
         "ages": [
-          9,
+          8,
           0
         ],
         "stun": [
